@@ -38,7 +38,7 @@ default = "{album.artist}/{album.title}/{item.title}"
 # normal - 320 kbps, m4a
 # high - 16 bit, 44.1 kHz, flac
 # max - up to 24 bit, 192 kHz, flac 
-track_quality = "high"
+track_quality = "max"
 
 # sd - 360p
 # hd - 720p
@@ -149,7 +149,7 @@ allowed = [
 
 [m3u]
 # m3u is a text file that holds data about playlists.
-save = false
+save = true
 
 # "album", "mix", "playlist"
 allowed = ["album", "mix", "playlist"]
